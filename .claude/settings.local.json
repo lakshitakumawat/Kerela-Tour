@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php spark *)",
+      "Bash(php -l app/Libraries/AnalyticsTracker.php)",
+      "Bash(php -l app/Filters/AnalyticsFilter.php)",
+      "Bash(php -l app/Controllers/AnalyticsController.php)",
+      "Bash(php -l app/Models/VisitorModel.php)",
+      "Bash(php -l app/Models/AnalyticsSessionModel.php)",
+      "Bash(php -r ' *)",
+      "Bash(curl -s -i \"http://localhost/kerala/public/admin/analytics/overview\")",
+      "Bash(curl -s \"http://localhost/kerala/public/admin/login\" -c /tmp/cookies.txt -b /tmp/cookies.txt -d \"email=guddu2747%40gmail.com&password=admin123\" -L)",
+      "Bash(curl -s -i -X GET \"http://localhost/kerala/public/admin/analytics/overview\" -H \"X-Requested-With: XMLHttpRequest\")"
+    ]
+  }
+}
